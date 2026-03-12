@@ -23,7 +23,7 @@
 
 ```bash
 # Clone o repositório
-git clone [URL_DO_SEU_REPO]
+git clone https://github.com/LucasDeSouzaLemes/TF.git
 cd TF03
 
 # Subir todos os serviços
